@@ -17,7 +17,7 @@ cd "$(dirname "$0")"
 
 MEZ="${MEZ:-../../mezze/cli/build/install/mez/bin/mez}"
 # Use the toolchain's bundled stdlib, never a stale installed one.
-export MEZZE_HOME="${MEZZE_HOME-}"
+unset MEZZE_HOME
 
 echo "→ mez sync"
 "$MEZ" sync
